@@ -16819,6 +16819,48 @@
             ]
         },
         {
+            "pakku_id": "PWFcHbfmHQxVlm8l",
+            "pakku_links": [
+                "z279g7P89PxKRQsG"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "sable-cleanup"
+            },
+            "name": {
+                "modrinth": "Sable CleanUp"
+            },
+            "id": {
+                "modrinth": "wVnz7KNf"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Sable_Cleanup_0.4.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/wVnz7KNf/versions/jSPWQAww/Sable_Cleanup_0.4.0.jar",
+                    "id": "jSPWQAww",
+                    "parent_id": "wVnz7KNf",
+                    "hashes": {
+                        "sha512": "d6fb7fe25a3d20e8c4b95941aad0bd2e60003a3a2b6a1a8347c52268cbefa1f20661672f64fb6bff64e3c26e2d987deb966073ecad6fdd692a57d9b9bdd57347",
+                        "sha1": "2e802b97d1086526976a1e3efeb07bd1ff3d9b20"
+                    },
+                    "required_dependencies": [
+                        "T9PomCSv"
+                    ],
+                    "size": 1085529,
+                    "date_published": "2026-11-18T08:12:46.748526Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "BV5Spr0JWgCJMXMj",
             "type": "MOD",
             "side": "CLIENT",
